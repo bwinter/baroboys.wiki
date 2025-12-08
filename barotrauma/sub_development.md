@@ -9,9 +9,8 @@ Works on Windows but requires different commands.
 Use VirtualBox to get Windows
 
 Setting up file paths:
-
-![VirtualBox Disk Setup](VirtualBox_Shared_Folders.png)
-[[/images/VirtualBox_Shared_Folders.png|VirtualBox Setup]]
+(VirtualBox_Shared_Folders.png)
+[[VirtualBox_Shared_Folders.png|VirtualBox Setup]]
 
 See `scripts/save-decompressor`
 
