@@ -1,4 +1,4 @@
-# NOTE THIS NO LONGER WORKS DUE TO MAC OS FENCING!
+# ⚠️NOTE THIS NO LONGER WORKS DUE TO MAC OS FENCING!
 
 Works on Windows but requires different commands.
 
@@ -10,7 +10,7 @@ Use VirtualBox to get Windows
 
 Setting up file paths:
 
-![VirtualBox Disk Setup](VirtualBox%20Shared%20Folders.png)
+![VirtualBox Disk Setup](VirtualBox_Shared_Folders.png)
 
 See `scripts/save-decompressor`
 
