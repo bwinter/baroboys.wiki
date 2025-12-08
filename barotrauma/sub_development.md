@@ -9,7 +9,8 @@ Works on Windows but requires different commands.
 Use VirtualBox to get Windows
 
 Setting up file paths:
-![VirtualBox Shared Folders](https://raw.githubusercontent.com/wiki/bwinter/baroboys/barotrauma/VirtualBox_Shared_Folders.png
+
+![VirtualBox Shared Folders](https://raw.githubusercontent.com/wiki/bwinter/baroboys/barotrauma/VirtualBox_Shared_Folders.png)
 
 
 See `scripts/save-decompressor`
