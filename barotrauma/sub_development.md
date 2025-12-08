@@ -11,6 +11,7 @@ Use VirtualBox to get Windows
 Setting up file paths:
 
 ![VirtualBox Disk Setup](VirtualBox_Shared_Folders.png)
+[[/images/VirtualBox_Shared_Folders.png|VirtualBox Setup]]
 
 See `scripts/save-decompressor`
 
