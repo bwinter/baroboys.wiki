@@ -9,8 +9,8 @@ Works on Windows but requires different commands.
 Use VirtualBox to get Windows
 
 Setting up file paths:
-(VirtualBox_Shared_Folders.png)
-[[VirtualBox_Shared_Folders.png|VirtualBox Setup]]
+![VirtualBox Shared Folders](https://raw.githubusercontent.com/wiki/bwinter/baroboys/barotrauma/VirtualBox_Shared_Folders.png
+
 
 See `scripts/save-decompressor`
 
